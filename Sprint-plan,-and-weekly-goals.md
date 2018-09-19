@@ -2,7 +2,7 @@ Initial plan, likely to change, but will give an idea of if I am on track
 
 In weeks 1, 12 and 13 I will work only on the project, so I am expecting a greater amount of work in these weeks
 
-### Sprint 1, aim to show circuits on screen and save/ load
+### Sprint 1, show circuits on screen and save/ load
 
 1. Set-up environment, write specification, and start dissertation 
 2. Wire-frame, build java models
