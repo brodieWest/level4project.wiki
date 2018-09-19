@@ -37,11 +37,11 @@ _weeks 11 and 12 will likely involve implementing some of features mentioned ear
 17. Carry out tests
 18. Write up evaluation, and add to dissertation
 
-### Sprint 8,
+### Sprint 8, dissertation
 19. focus on writing dissertation
 20. Finish code, deploy
 21. Complete dissertation
 
-### Sprint 9,
+### Sprint 9, handin
 22. Write presentation
 23. Polish and hand in dissertation
