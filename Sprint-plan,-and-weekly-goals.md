@@ -1,5 +1,3 @@
-# Weekly plan:
-
 Initial plan, likely to change, but will give an idea of if I am on track
 
 In weeks 1, 12 and 13 I will work only on the project, so I am expecting a greater amount of work in these weeks
