@@ -21,13 +21,13 @@ Users should be able to:
 
 Non-functional requirements:
 
-1. Must be suitable for those with little or no knowledge of digital circuits
-2. Must be usable without large amounts of external documentation
-3. Run on University of Glasgow system computers
-4. Simulate circuits up to the size of RTM circuit used in first year compsci at a reasonable speed (desirable)
-5. Improve upon existing systems, likely in terms of usability (desirable)
+13. Must be suitable for those with little or no knowledge of digital circuits
+14. Must be usable without large amounts of external documentation
+15. Run on University of Glasgow system computers
+16. Simulate circuits up to the size of RTM circuit used in first year compsci at a reasonable speed (desirable)
+17. Improve upon existing systems, likely in terms of usability (desirable)
 
 Further goals:
 
-1. learning tools, e.g. a tutorial on circuits for new users
-2. more complex analysis tools, e.g. easy to read textual view of inputs/ outputs
+18. learning tools, e.g. a tutorial on circuits for new users
+19. more complex analysis tools, e.g. easy to read textual view of inputs/ outputs
