@@ -4,7 +4,7 @@ This project should simulate synchronous digital logic circuits. The focus is to
 
 ## Requirements specification
 
-users should be able to:
+Users should be able to:
 
 1. Build synchronous digital logic circuit components onscreen
 2. Add wires between components
